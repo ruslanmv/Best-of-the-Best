@@ -1968,9 +1968,16 @@
   },
   {
     "kind": "tutorial",
-    "id": "pyg",
+    "id": "rugpt3",
     "version": 1,
-    "date": "2026-11-28",
-    "filename": "2026-11-28-tutorial-pyg.md"
+    "date": "2026-11-29",
+    "filename": "2026-11-29-tutorial-rugpt3.md"
+  },
+  {
+    "kind": "tutorial",
+    "id": "rugpt3",
+    "version": 1,
+    "date": "2026-11-29",
+    "filename": "2026-11-29-tutorial-rugpt3.md"
   }
 ]

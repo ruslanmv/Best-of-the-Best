@@ -2033,6 +2033,21 @@
     "teaser": "/assets/images/2026-05-12-tutorial-vc/teaser-ai.jpg"
   },
   {
+    "filename": "2026-11-29-tutorial-rugpt3.md",
+    "url": "/blog/posts/2026-11-29-tutorial-rugpt3.html",
+    "title": "ruGPT3: State-of-the-Art Russian Language Model for Text Generation & Translation",
+    "date": "2026-11-29T09:00:00+00:00",
+    "author": "Ruslanmv",
+    "tags": [
+      "ruGPT3",
+      "natural-language-processing",
+      "text-generation",
+      "translation"
+    ],
+    "excerpt": "Discover ruGPT3, a powerful Russian language model for text generation, translation, and fine-tuning. Learn how to install, use, and leverage its capabilities in your projects.",
+    "teaser": "/assets/images/2026-11-29-tutorial-rugpt3/teaser-ai.jpg"
+  },
+  {
     "filename": "2026-08-01-tutorial-nemo.md",
     "url": "/blog/posts/2026-08-01-tutorial-nemo.html",
     "title": "nemo-nvidia-toolkit-for-nlp-explained",
