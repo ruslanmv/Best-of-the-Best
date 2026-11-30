@@ -1986,6 +1986,22 @@
     "teaser": "/assets/images/2025-12-26-package-folium/teaser-ai.jpg"
   },
   {
+    "filename": "2026-11-30-tutorial-mubert.md",
+    "url": "/blog/posts/2026-11-30-tutorial-mubert.html",
+    "title": "mubert: real-time music generation for apps and services",
+    "date": "2026-11-30T09:00:00+00:00",
+    "author": "Ruslanmv",
+    "tags": [
+      "mubert",
+      "music-generation",
+      "real-time",
+      "application-development",
+      "background-music"
+    ],
+    "excerpt": "Learn about mubert, a powerful platform for real-time music generation and recommendation. Discover key features, get started with easy installation, and explore practical examples for enhancing user experiences.",
+    "teaser": "/assets/images/2026-11-30-tutorial-mubert/teaser-ai.jpg"
+  },
+  {
     "filename": "2026-09-24-tutorial-mmagic.md",
     "url": "/blog/posts/2026-09-24-tutorial-mmagic.html",
     "title": "mmagic: a guide to version 1.2.0 for image & video synthesis",

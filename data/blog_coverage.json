@@ -1975,9 +1975,16 @@
   },
   {
     "kind": "tutorial",
-    "id": "rugpt3",
+    "id": "mubert",
     "version": 1,
-    "date": "2026-11-29",
-    "filename": "2026-11-29-tutorial-rugpt3.md"
+    "date": "2026-11-30",
+    "filename": "2026-11-30-tutorial-mubert.md"
+  },
+  {
+    "kind": "tutorial",
+    "id": "mubert",
+    "version": 1,
+    "date": "2026-11-30",
+    "filename": "2026-11-30-tutorial-mubert.md"
   }
 ]
