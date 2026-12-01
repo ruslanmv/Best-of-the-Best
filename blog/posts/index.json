@@ -235,6 +235,24 @@
     "teaser": "/assets/images/2026-11-14-tutorial-glue-using-bert-on-tpu/teaser-ai.jpg"
   },
   {
+    "filename": "2026-12-01-tutorial-rudolph.md",
+    "url": "/blog/posts/2026-12-01-tutorial-rudolph.html",
+    "title": "ru-dolph: A Comprehensive Guide to Modern Data Handling",
+    "date": "2026-12-01T09:00:00+00:00",
+    "author": "Ruslanmv",
+    "tags": [
+      "ru-dolph",
+      "data-processing",
+      "data-analysis",
+      "python-library",
+      "data-science",
+      "pandas",
+      "numpy"
+    ],
+    "excerpt": "Explore RuDOLPH, a robust data processing library for efficient data manipulation and analysis. Learn key features, installation, and practical examples for data scientists and analysts.",
+    "teaser": "/assets/images/2026-12-01-tutorial-rudolph/teaser-ai.jpg"
+  },
+  {
     "filename": "2026-10-19-tutorial-reverb.md",
     "url": "/blog/posts/2026-10-19-tutorial-reverb.html",
     "title": "reverb: simplify regular expressions with python-like syntax",
