@@ -1989,9 +1989,16 @@
   },
   {
     "kind": "tutorial",
-    "id": "rudolph",
+    "id": "batch-rl",
     "version": 1,
-    "date": "2026-12-01",
-    "filename": "2026-12-01-tutorial-rudolph.md"
+    "date": "2026-12-03",
+    "filename": "2026-12-03-tutorial-batch-rl.md"
+  },
+  {
+    "kind": "tutorial",
+    "id": "batch-rl",
+    "version": 1,
+    "date": "2026-12-03",
+    "filename": "2026-12-03-tutorial-batch-rl.md"
   }
 ]
