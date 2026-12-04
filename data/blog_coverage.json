@@ -1996,9 +1996,16 @@
   },
   {
     "kind": "tutorial",
-    "id": "batch-rl",
+    "id": "efficientdet",
     "version": 1,
-    "date": "2026-12-03",
-    "filename": "2026-12-03-tutorial-batch-rl.md"
+    "date": "2026-12-04",
+    "filename": "2026-12-04-tutorial-efficientdet.md"
+  },
+  {
+    "kind": "tutorial",
+    "id": "efficientdet",
+    "version": 1,
+    "date": "2026-12-04",
+    "filename": "2026-12-04-tutorial-efficientdet.md"
   }
 ]

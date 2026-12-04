@@ -1930,6 +1930,24 @@
     "teaser": "/assets/images/2026-08-14-tutorial-aniportrait/teaser-ai.jpg"
   },
   {
+    "filename": "2026-12-04-tutorial-efficientdet.md",
+    "url": "/blog/posts/2026-12-04-tutorial-efficientdet.html",
+    "title": "efficientdet for object-detection",
+    "date": "2026-12-04T09:00:00+00:00",
+    "author": "Ruslanmv",
+    "tags": [
+      "efficientdet",
+      "object-detection",
+      "tensorflow",
+      "autonomous-driving",
+      "security-systems",
+      "machine-learning",
+      "model-scaling"
+    ],
+    "excerpt": "learn about efficientdet, a state-of-the-art object detection model that balances accuracy and efficiency. discover how to implement it in autonomous driving, security systems, and more.",
+    "teaser": "/assets/images/2026-12-04-tutorial-efficientdet/teaser-ai.jpg"
+  },
+  {
     "filename": "2026-10-14-tutorial-normflows.md",
     "url": "/blog/posts/2026-10-14-tutorial-normflows.html",
     "title": "normflows: Probabilistic Modeling with Normalizing Flows",
