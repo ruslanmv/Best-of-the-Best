@@ -2003,9 +2003,16 @@
   },
   {
     "kind": "tutorial",
-    "id": "efficientdet",
+    "id": "rl-games",
     "version": 1,
-    "date": "2026-12-04",
-    "filename": "2026-12-04-tutorial-efficientdet.md"
+    "date": "2026-12-05",
+    "filename": "2026-12-05-tutorial-rl-games.md"
+  },
+  {
+    "kind": "tutorial",
+    "id": "rl-games",
+    "version": 1,
+    "date": "2026-12-05",
+    "filename": "2026-12-05-tutorial-rl-games.md"
   }
 ]
