@@ -2010,9 +2010,16 @@
   },
   {
     "kind": "tutorial",
-    "id": "rl-games",
+    "id": "acme",
     "version": 1,
-    "date": "2026-12-05",
-    "filename": "2026-12-05-tutorial-rl-games.md"
+    "date": "2026-12-06",
+    "filename": "2026-12-06-tutorial-acme.md"
+  },
+  {
+    "kind": "tutorial",
+    "id": "acme",
+    "version": 1,
+    "date": "2026-12-06",
+    "filename": "2026-12-06-tutorial-acme.md"
   }
 ]

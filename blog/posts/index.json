@@ -1610,6 +1610,25 @@
     "teaser": "/assets/images/2026-05-27-tutorial-anomalib/teaser-ai.jpg"
   },
   {
+    "filename": "2026-12-06-tutorial-acme.md",
+    "url": "/blog/posts/2026-12-06-tutorial-acme.html",
+    "title": "acme-software-solutions-supply-chain-management",
+    "date": "2026-12-06T09:00:00+00:00",
+    "author": "Ruslanmv",
+    "tags": [
+      "acme",
+      "supply-chain",
+      "logistics",
+      "inventory-management",
+      "software-solutions",
+      "optimization",
+      "api",
+      "business"
+    ],
+    "excerpt": "learn about acme, a leading software solution in supply chain management, and discover how to get started with its advanced features for optimizing logistics and inventory. #acme #supplychain #logistics",
+    "teaser": "/assets/images/2026-12-06-tutorial-acme/teaser-ai.jpg"
+  },
+  {
     "filename": "2026-06-17-tutorial-mistral-small.md",
     "url": "/blog/posts/2026-06-17-tutorial-mistral-small.html",
     "title": "Mistral Small - Streamline Data Processing with Python Library",
