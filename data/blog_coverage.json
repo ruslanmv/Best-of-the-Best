@@ -2017,9 +2017,16 @@
   },
   {
     "kind": "tutorial",
-    "id": "acme",
+    "id": "rwkv",
     "version": 1,
-    "date": "2026-12-06",
-    "filename": "2026-12-06-tutorial-acme.md"
+    "date": "2026-12-07",
+    "filename": "2026-12-07-tutorial-rwkv.md"
+  },
+  {
+    "kind": "tutorial",
+    "id": "rwkv",
+    "version": 1,
+    "date": "2026-12-07",
+    "filename": "2026-12-07-tutorial-rwkv.md"
   }
 ]

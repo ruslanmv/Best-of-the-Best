@@ -3501,6 +3501,24 @@
     "teaser": "/assets/images/2026-08-26-tutorial-stable-cascade/teaser-ai.jpg"
   },
   {
+    "filename": "2026-12-07-tutorial-rwkv.md",
+    "url": "/blog/posts/2026-12-07-tutorial-rwkv.html",
+    "title": "rwkv-what-you-need-to-know-about-this-state-of-the-art-language-model",
+    "date": "2026-12-07T09:00:00+00:00",
+    "author": "Ruslanmv",
+    "tags": [
+      "rwkv",
+      "text-generation",
+      "language-model",
+      "transformer",
+      "chatbots",
+      "content-creation",
+      "machine-learning"
+    ],
+    "excerpt": "Discover rwkv, a cutting-edge transformer-based language model for text generation. Learn how to set it up, its key features, and practical examples. Stay ahead with the latest version 1.2.3.",
+    "teaser": "/assets/images/2026-12-07-tutorial-rwkv/teaser-ai.jpg"
+  },
+  {
     "filename": "2026-03-30-repo-compvis-stable-diffusion.md",
     "url": "/blog/posts/2026-03-30-repo-compvis-stable-diffusion.html",
     "title": "compvis/stable-diffusion: text-to-image generation model",
