@@ -2024,9 +2024,16 @@
   },
   {
     "kind": "tutorial",
-    "id": "rwkv",
+    "id": "netket",
     "version": 1,
-    "date": "2026-12-07",
-    "filename": "2026-12-07-tutorial-rwkv.md"
+    "date": "2026-12-10",
+    "filename": "2026-12-10-tutorial-netket.md"
+  },
+  {
+    "kind": "tutorial",
+    "id": "netket",
+    "version": 1,
+    "date": "2026-12-10",
+    "filename": "2026-12-10-tutorial-netket.md"
   }
 ]

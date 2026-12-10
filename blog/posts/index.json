@@ -1389,6 +1389,24 @@
     "teaser": "/assets/images/2026-11-24-tutorial-tensor-parallel/teaser-ai.jpg"
   },
   {
+    "filename": "2026-12-10-tutorial-netket.md",
+    "url": "/blog/posts/2026-12-10-tutorial-netket.html",
+    "title": "netket: simulate quantum systems with machine learning",
+    "date": "2026-12-10T09:00:00+00:00",
+    "author": "Ruslanmv",
+    "tags": [
+      "netket",
+      "quantum-computing",
+      "machine-learning",
+      "quantum-systems",
+      "simulations",
+      "variational-states",
+      "quantum-algorithms"
+    ],
+    "excerpt": "netket is a python library for studying quantum many-body systems. learn how to use it for simulating quantum dynamics, finding ground states, and exploring quantum phases of matter.",
+    "teaser": "/assets/images/2026-12-10-tutorial-netket/teaser-ai.jpg"
+  },
+  {
     "filename": "2026-11-18-tutorial-dall-e-flow.md",
     "url": "/blog/posts/2026-11-18-tutorial-dall-e-flow.html",
     "title": "dalle-flow-guide-image-generation-tool",
