@@ -2031,9 +2031,16 @@
   },
   {
     "kind": "tutorial",
-    "id": "netket",
+    "id": "stable-diffusion",
     "version": 1,
-    "date": "2026-12-10",
-    "filename": "2026-12-10-tutorial-netket.md"
+    "date": "2026-12-11",
+    "filename": "2026-12-11-tutorial-stable-diffusion.md"
+  },
+  {
+    "kind": "tutorial",
+    "id": "stable-diffusion",
+    "version": 1,
+    "date": "2026-12-11",
+    "filename": "2026-12-11-tutorial-stable-diffusion.md"
   }
 ]

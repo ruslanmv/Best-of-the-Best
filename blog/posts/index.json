@@ -2821,6 +2821,21 @@
     "teaser": "/assets/images/2026-08-24-tutorial-optuna/teaser-ai.jpg"
   },
   {
+    "filename": "2026-12-11-tutorial-stable-diffusion.md",
+    "url": "/blog/posts/2026-12-11-tutorial-stable-diffusion.html",
+    "title": "stable-diffusion-a-guide-to-image-generation",
+    "date": "2026-12-11T09:00:00+00:00",
+    "author": "Ruslanmv",
+    "tags": [
+      "stable-diffusion",
+      "image-generation",
+      "ai-art",
+      "python"
+    ],
+    "excerpt": "Learn about Stable Diffusion, a state-of-the-art framework for generating images from text prompts. Discover how to install, use, and optimize Stable Diffusion for various applications.",
+    "teaser": "/assets/images/2026-12-11-tutorial-stable-diffusion/teaser-ai.jpg"
+  },
+  {
     "filename": "2026-05-08-paper-pifu.md",
     "url": "/blog/posts/2026-05-08-paper-pifu.html",
     "title": "pi-fu-for-3d-human-reconstruction-from-single-image",
