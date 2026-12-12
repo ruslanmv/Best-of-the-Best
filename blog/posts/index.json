@@ -1714,6 +1714,25 @@
     "teaser": "/assets/images/2026-11-21-tutorial-open-assistant/teaser-ai.jpg"
   },
   {
+    "filename": "2026-12-12-tutorial-deep-mac.md",
+    "url": "/blog/posts/2026-12-12-tutorial-deep-mac.html",
+    "title": "deep-mac: optimize deep neural networks for better performance",
+    "date": "2026-12-12T09:00:00+00:00",
+    "author": "Ruslanmv",
+    "tags": [
+      "deep-mac",
+      "machine-learning",
+      "neural-networks",
+      "optimization",
+      "python",
+      "deep-learning",
+      "framework",
+      "models"
+    ],
+    "excerpt": "Learn how to use the advanced Deep-MAC framework for optimizing deep neural networks, including model optimization, memory-efficient training, and practical examples in image and natural language processing.",
+    "teaser": "/assets/images/2026-12-12-tutorial-deep-mac/teaser-ai.jpg"
+  },
+  {
     "filename": "2026-06-08-tutorial-haiku.md",
     "url": "/blog/posts/2026-06-08-tutorial-haiku.html",
     "title": "Haiku - Simple Python Web Framework",
