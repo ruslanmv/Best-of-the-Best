@@ -2045,9 +2045,16 @@
   },
   {
     "kind": "tutorial",
-    "id": "deep-mac",
+    "id": "nl-augmenter",
     "version": 1,
-    "date": "2026-12-12",
-    "filename": "2026-12-12-tutorial-deep-mac.md"
+    "date": "2026-12-13",
+    "filename": "2026-12-13-tutorial-nl-augmenter.md"
+  },
+  {
+    "kind": "tutorial",
+    "id": "nl-augmenter",
+    "version": 1,
+    "date": "2026-12-13",
+    "filename": "2026-12-13-tutorial-nl-augmenter.md"
   }
 ]
