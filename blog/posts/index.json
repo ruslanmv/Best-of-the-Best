@@ -1628,6 +1628,21 @@
     "teaser": "/assets/images/2026-05-27-tutorial-anomalib/teaser-ai.jpg"
   },
   {
+    "filename": "2026-12-16-tutorial-mindseye.md",
+    "url": "/blog/posts/2026-12-16-tutorial-mindseye.html",
+    "title": "meyeseproject - visual recognition toolkit",
+    "date": "2026-12-16T09:00:00+00:00",
+    "author": "Ruslanmv",
+    "tags": [
+      "mindsEye",
+      "computer-vision",
+      "image-analysis",
+      "video-processing"
+    ],
+    "excerpt": "mindsEye is a powerful tool for developers and researchers, offering advanced computer vision capabilities for image and video analysis. Learn how to install and use it with practical examples and best practices.",
+    "teaser": "/assets/images/2026-12-16-tutorial-mindseye/teaser-ai.jpg"
+  },
+  {
     "filename": "2026-12-06-tutorial-acme.md",
     "url": "/blog/posts/2026-12-06-tutorial-acme.html",
     "title": "acme-software-solutions-supply-chain-management",

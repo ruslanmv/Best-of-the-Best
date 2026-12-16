@@ -2066,9 +2066,16 @@
   },
   {
     "kind": "tutorial",
-    "id": "yolov5-on-custom-objects",
+    "id": "mindseye",
     "version": 1,
     "date": "2026-12-16",
-    "filename": "2026-12-16-tutorial-yolov5-on-custom-objects.md"
+    "filename": "2026-12-16-tutorial-mindseye.md"
+  },
+  {
+    "kind": "tutorial",
+    "id": "mindseye",
+    "version": 1,
+    "date": "2026-12-16",
+    "filename": "2026-12-16-tutorial-mindseye.md"
   }
 ]
