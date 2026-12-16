@@ -3534,6 +3534,23 @@
     "teaser": "/assets/images/2026-09-18-tutorial-animatediff/teaser-ai.jpg"
   },
   {
+    "filename": "2026-12-16-tutorial-yolov5-on-custom-objects.md",
+    "url": "/blog/posts/2026-12-16-tutorial-yolov5-on-custom-objects.html",
+    "title": "yolov5 on custom objects: real-time detection for specialized applications",
+    "date": "2026-12-16T09:00:00+00:00",
+    "author": "Ruslanmv",
+    "tags": [
+      "yolov5",
+      "custom objects",
+      "object detection",
+      "autonomous vehicles",
+      "industrial automation",
+      "real-time detection"
+    ],
+    "excerpt": "learn how to use yolo v5 for custom object detection in autonomous vehicles, industrial quality control, and more. discover best practices and practical examples.",
+    "teaser": "/assets/images/2026-12-16-tutorial-yolov5-on-custom-objects/teaser-ai.jpg"
+  },
+  {
     "filename": "2026-08-21-tutorial-instructor.md",
     "url": "/blog/posts/2026-08-21-tutorial-instructor.html",
     "title": "Instructor: Simplify Data Extraction with Python Library",
