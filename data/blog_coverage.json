@@ -2073,9 +2073,16 @@
   },
   {
     "kind": "tutorial",
-    "id": "mindseye",
+    "id": "py-irt",
     "version": 1,
-    "date": "2026-12-16",
-    "filename": "2026-12-16-tutorial-mindseye.md"
+    "date": "2026-12-17",
+    "filename": "2026-12-17-tutorial-py-irt.md"
+  },
+  {
+    "kind": "tutorial",
+    "id": "py-irt",
+    "version": 1,
+    "date": "2026-12-17",
+    "filename": "2026-12-17-tutorial-py-irt.md"
   }
 ]
