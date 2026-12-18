@@ -2080,9 +2080,16 @@
   },
   {
     "kind": "tutorial",
-    "id": "py-irt",
+    "id": "big-bench",
     "version": 1,
-    "date": "2026-12-17",
-    "filename": "2026-12-17-tutorial-py-irt.md"
+    "date": "2026-12-18",
+    "filename": "2026-12-18-tutorial-big-bench.md"
+  },
+  {
+    "kind": "tutorial",
+    "id": "big-bench",
+    "version": 1,
+    "date": "2026-12-18",
+    "filename": "2026-12-18-tutorial-big-bench.md"
   }
 ]
