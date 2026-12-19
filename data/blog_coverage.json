@@ -2087,9 +2087,16 @@
   },
   {
     "kind": "tutorial",
-    "id": "big-bench",
+    "id": "huggingartists",
     "version": 1,
-    "date": "2026-12-18",
-    "filename": "2026-12-18-tutorial-big-bench.md"
+    "date": "2026-12-19",
+    "filename": "2026-12-19-tutorial-huggingartists.md"
+  },
+  {
+    "kind": "tutorial",
+    "id": "huggingartists",
+    "version": 1,
+    "date": "2026-12-19",
+    "filename": "2026-12-19-tutorial-huggingartists.md"
   }
 ]

@@ -2583,6 +2583,25 @@
     "teaser": "/assets/images/2026-01-24-package-mmsegmentation/teaser-ai.jpg"
   },
   {
+    "filename": "2026-12-19-tutorial-huggingartists.md",
+    "url": "/blog/posts/2026-12-19-tutorial-huggingartists.html",
+    "title": "huggingartists: Generate Digital Art with Machine Learning",
+    "date": "2026-12-19T09:00:00+00:00",
+    "author": "Ruslanmv",
+    "tags": [
+      "huggingartists",
+      "digital-art",
+      "machine-learning",
+      "python-library",
+      "generative-art",
+      "ai-creativity",
+      "deep-learning",
+      "art-generation"
+    ],
+    "excerpt": "Learn how to use HuggingArtists, a Python library for generating high-quality digital art using machine learning models. Discover installation, core concepts, and practical examples.",
+    "teaser": "/assets/images/2026-12-19-tutorial-huggingartists/teaser-ai.jpg"
+  },
+  {
     "filename": "2026-11-05-tutorial-audiolm.md",
     "url": "/blog/posts/2026-11-05-tutorial-audiolm.html",
     "title": "audiolm: state-of-the-art text-to-audio model",
