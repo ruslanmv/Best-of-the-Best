@@ -3613,6 +3613,22 @@
     "teaser": "/assets/images/2026-10-06-tutorial-threestudio/teaser-ai.jpg"
   },
   {
+    "filename": "2026-12-20-tutorial-introduction-to-the-tensorflow-models-nlp-library.md",
+    "url": "/blog/posts/2026-12-20-tutorial-introduction-to-the-tensorflow-models-nlp-library.html",
+    "title": "introduction-to-the-tensorflow-models-nlp-library",
+    "date": "2026-12-20T09:00:00+00:00",
+    "author": "Ruslanmv",
+    "tags": [
+      "tensorflow",
+      "nlp",
+      "models",
+      "sentiment-analysis",
+      "named-entity-recognition"
+    ],
+    "excerpt": "learn about the tensorflow models nlp library, its key features, and how to get started with pre-trained models for nlp tasks like sentiment analysis and named entity recognition.",
+    "teaser": "/assets/images/2026-12-20-tutorial-introduction-to-the-tensorflow-models-nlp-library/teaser-ai.jpg"
+  },
+  {
     "filename": "2026-04-22-paper-moco.md",
     "url": "/blog/posts/2026-04-22-paper-moco.html",
     "title": "mo-co-optimizer-for-motion-capture-data",

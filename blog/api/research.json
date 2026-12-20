@@ -2,12 +2,12 @@
   {
     "title": "TPOT",
     "url": "https://doi.org/10.1007/978-3-030-05318-5_8",
-    "date": "2026-12-19T10:28:19.777953",
+    "date": "2026-12-20T10:38:23.982678",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -15,12 +15,12 @@
   {
     "title": "NeuSpell",
     "url": "https://doi.org/10.18653/v1/2020.emnlp-demos.21",
-    "date": "2026-12-19T10:28:19.777951",
+    "date": "2026-12-20T10:38:23.982673",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -28,12 +28,12 @@
   {
     "title": "Contextualized Topic Models",
     "url": "https://doi.org/10.18653/v1/2021.eacl-main.143",
-    "date": "2026-12-19T10:28:19.777949",
+    "date": "2026-12-20T10:38:23.982668",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -41,12 +41,12 @@
   {
     "title": "XGBoost",
     "url": "https://doi.org/10.1145/2939672.2939785",
-    "date": "2026-12-19T10:28:19.777946",
+    "date": "2026-12-20T10:38:23.982660",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -54,12 +54,12 @@
   {
     "title": "Cleanlab",
     "url": "https://doi.org/10.1613/jair.1.12125",
-    "date": "2026-12-19T10:28:19.777944",
+    "date": "2026-12-20T10:38:23.982655",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -67,12 +67,12 @@
   {
     "title": "PyTerrier",
     "url": "https://doi.org/10.1145/3459637.3482013",
-    "date": "2026-12-19T10:28:19.777942",
+    "date": "2026-12-20T10:38:23.982649",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -80,12 +80,12 @@
   {
     "title": "deep-significance",
     "url": "https://doi.org/10.18653/v1/p19-1266",
-    "date": "2026-12-19T10:28:19.777940",
+    "date": "2026-12-20T10:38:23.982644",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -93,12 +93,12 @@
   {
     "title": "Kornia",
     "url": "https://doi.org/10.1109/WACV45572.2020.9093363",
-    "date": "2026-12-19T10:28:19.777938",
+    "date": "2026-12-20T10:38:23.982639",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -106,12 +106,12 @@
   {
     "title": "SAHI",
     "url": "https://doi.org/10.1109/ICIP46576.2022.9897990",
-    "date": "2026-12-19T10:28:19.777936",
+    "date": "2026-12-20T10:38:23.982634",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -119,12 +119,12 @@
   {
     "title": "py-irt",
     "url": "https://doi.org/10.18653/v1/2021.acl-long.346",
-    "date": "2026-12-19T10:28:19.777935",
+    "date": "2026-12-20T10:38:23.982629",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -132,12 +132,12 @@
   {
     "title": "MMOCR",
     "url": "https://doi.org/10.1145/3474085.3478328",
-    "date": "2026-12-19T10:28:19.777931",
+    "date": "2026-12-20T10:38:23.982620",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -145,12 +145,12 @@
   {
     "title": "MMRotate",
     "url": "https://doi.org/10.1145/3503161.3548541",
-    "date": "2026-12-19T10:28:19.777929",
+    "date": "2026-12-20T10:38:23.982615",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -158,12 +158,12 @@
   {
     "title": "PyTorchVideo",
     "url": "https://doi.org/10.1145/3474085.3478329",
-    "date": "2026-12-19T10:28:19.777927",
+    "date": "2026-12-20T10:38:23.982610",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -171,12 +171,12 @@
   {
     "title": "Scenic",
     "url": "https://doi.org/10.1109/CVPR52688.2022.02070",
-    "date": "2026-12-19T10:28:19.777925",
+    "date": "2026-12-20T10:38:23.982605",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -184,12 +184,12 @@
   {
     "title": "EfficientDet",
     "url": "https://doi.org/10.1109/CVPR42600.2020.01079",
-    "date": "2026-12-19T10:28:19.777922",
+    "date": "2026-12-20T10:38:23.982596",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -197,12 +197,12 @@
   {
     "title": "TensorFlow Graphics",
     "url": "https://doi.org/10.1145/3450508.3464595",
-    "date": "2026-12-19T10:28:19.777920",
+    "date": "2026-12-20T10:38:23.982591",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -210,12 +210,12 @@
   {
     "title": "Classify text with BERT",
     "url": "https://doi.org/10.18653/v1/N19-1423",
-    "date": "2026-12-19T10:28:19.777916",
+    "date": "2026-12-20T10:38:23.982583",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -223,12 +223,12 @@
   {
     "title": "Image segmentation",
     "url": "http://doi.org/10.1007/978-3-319-24574-4_28",
-    "date": "2026-12-19T10:28:19.777914",
+    "date": "2026-12-20T10:38:23.982577",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -236,12 +236,12 @@
   {
     "title": "Pix2Pix",
     "url": "https://doi.org/10.1109/CVPR.2017.632",
-    "date": "2026-12-19T10:28:19.777912",
+    "date": "2026-12-20T10:38:23.982572",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -249,12 +249,12 @@
   {
     "title": "CycleGAN",
     "url": "https://doi.org/10.1109/ICCV.2017.244",
-    "date": "2026-12-19T10:28:19.777911",
+    "date": "2026-12-20T10:38:23.982567",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -262,12 +262,12 @@
   {
     "title": "AudioLM",
     "url": "https://doi.org/10.1109/TASLP.2023.3288409",
-    "date": "2026-12-19T10:28:19.777909",
+    "date": "2026-12-20T10:38:23.982562",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -275,12 +275,12 @@
   {
     "title": "FELIX",
     "url": "https://doi.org/10.1007/978-3-031-70359-1_14",
-    "date": "2026-12-19T10:28:19.777907",
+    "date": "2026-12-20T10:38:23.982557",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -288,12 +288,12 @@
   {
     "title": "Score Jacobian Chaining",
     "url": "https://doi.org/10.1109/CVPR52729.2023.01214",
-    "date": "2026-12-19T10:28:19.777905",
+    "date": "2026-12-20T10:38:23.982553",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -301,12 +301,12 @@
   {
     "title": "CodeTalker",
     "url": "https://doi.org/10.1109/CVPR52729.2023.01229",
-    "date": "2026-12-19T10:28:19.777903",
+    "date": "2026-12-20T10:38:23.982548",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -314,12 +314,12 @@
   {
     "title": "DifFace",
     "url": "https://doi.org/10.1109/TPAMI.2024.3432651",
-    "date": "2026-12-19T10:28:19.777901",
+    "date": "2026-12-20T10:38:23.982543",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -327,12 +327,12 @@
   {
     "title": "BiRefNet",
     "url": "https://doi.org/10.26599/AIR.2024.9150038",
-    "date": "2026-12-19T10:28:19.777900",
+    "date": "2026-12-20T10:38:23.982538",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -340,12 +340,12 @@
   {
     "title": "BasicVSR++",
     "url": "https://doi.org/10.1109/CVPR52688.2022.00588",
-    "date": "2026-12-19T10:28:19.777898",
+    "date": "2026-12-20T10:38:23.982533",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -353,12 +353,12 @@
   {
     "title": "RealBasicVSR",
     "url": "https://doi.org/10.1109/CVPR52688.2022.00587",
-    "date": "2026-12-19T10:28:19.777896",
+    "date": "2026-12-20T10:38:23.982528",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -366,12 +366,12 @@
   {
     "title": "ROMP",
     "url": "https://doi.org/10.1109/ICCV48922.2021.01099",
-    "date": "2026-12-19T10:28:19.777894",
+    "date": "2026-12-20T10:38:23.982524",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -379,12 +379,12 @@
   {
     "title": "FateZero",
     "url": "https://doi.org/10.1109/ICCV51070.2023.01460",
-    "date": "2026-12-19T10:28:19.777892",
+    "date": "2026-12-20T10:38:23.982519",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -392,12 +392,12 @@
   {
     "title": "HMR",
     "url": "https://doi.org/10.1109/CVPR.2018.00744",
-    "date": "2026-12-19T10:28:19.777889",
+    "date": "2026-12-20T10:38:23.982511",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -405,12 +405,12 @@
   {
     "title": "FollowYourPose",
     "url": "https://doi.org/10.1609/aaai.v38i5.28206",
-    "date": "2026-12-19T10:28:19.777887",
+    "date": "2026-12-20T10:38:23.982506",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -418,12 +418,12 @@
   {
     "title": "SCALE",
     "url": "https://doi.org/10.1109/CVPR46437.2021.01582",
-    "date": "2026-12-19T10:28:19.777885",
+    "date": "2026-12-20T10:38:23.982499",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -431,12 +431,12 @@
   {
     "title": "CAPE",
     "url": "https://doi.org/10.1109/CVPR42600.2020.00650",
-    "date": "2026-12-19T10:28:19.777883",
+    "date": "2026-12-20T10:38:23.982480",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -444,12 +444,12 @@
   {
     "title": "SPIN",
     "url": "https://doi.org/10.1109/ICCV.2019.00234",
-    "date": "2026-12-19T10:28:19.777881",
+    "date": "2026-12-20T10:38:23.982478",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -457,12 +457,12 @@
   {
     "title": "AlphaPose",
     "url": "https://doi.org/10.1109/TPAMI.2022.3222784",
-    "date": "2026-12-19T10:28:19.777879",
+    "date": "2026-12-20T10:38:23.982475",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -470,12 +470,12 @@
   {
     "title": "VIBE",
     "url": "https://doi.org/10.1109/CVPR42600.2020.00530",
-    "date": "2026-12-19T10:28:19.777878",
+    "date": "2026-12-20T10:38:23.982473",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -483,12 +483,12 @@
   {
     "title": "Background Matting V2",
     "url": "https://doi.org/10.1109/CVPR46437.2021.00865",
-    "date": "2026-12-19T10:28:19.777876",
+    "date": "2026-12-20T10:38:23.982471",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -496,12 +496,12 @@
   {
     "title": "RITM",
     "url": "https://doi.org/10.1109/ICIP46576.2022.9897365",
-    "date": "2026-12-19T10:28:19.777874",
+    "date": "2026-12-20T10:38:23.982468",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -509,12 +509,12 @@
   {
     "title": "f-BRS",
     "url": "https://doi.org/10.1109/CVPR42600.2020.00865",
-    "date": "2026-12-19T10:28:19.777872",
+    "date": "2026-12-20T10:38:23.982466",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -522,12 +522,12 @@
   {
     "title": "DeepLabCut",
     "url": "https://doi.org/10.1038/s41593-018-0209-y",
-    "date": "2026-12-19T10:28:19.777870",
+    "date": "2026-12-20T10:38:23.982464",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -535,12 +535,12 @@
   {
     "title": "T2M-GPT",
     "url": "https://doi.org/10.1109/CVPR52729.2023.01415",
-    "date": "2026-12-19T10:28:19.777868",
+    "date": "2026-12-20T10:38:23.982461",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -548,12 +548,12 @@
   {
     "title": "VideoReTalking",
     "url": "https://doi.org/10.1145/3550469.3555399",
-    "date": "2026-12-19T10:28:19.777865",
+    "date": "2026-12-20T10:38:23.982457",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -561,12 +561,12 @@
   {
     "title": "SadTalker",
     "url": "https://doi.org/10.1109/CVPR52729.2023.00836",
-    "date": "2026-12-19T10:28:19.777861",
+    "date": "2026-12-20T10:38:23.982452",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -574,12 +574,12 @@
   {
     "title": "Gaussian Splatting",
     "url": "https://doi.org/10.1145/3592433",
-    "date": "2026-12-19T10:28:19.777859",
+    "date": "2026-12-20T10:38:23.982450",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -587,12 +587,12 @@
   {
     "title": "Tune-A-Video",
     "url": "https://doi.org/10.1109/ICCV51070.2023.00701",
-    "date": "2026-12-19T10:28:19.777857",
+    "date": "2026-12-20T10:38:23.982448",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -600,12 +600,12 @@
   {
     "title": "Text2Video-Zero",
     "url": "https://doi.org/10.1109/ICCV51070.2023.01462",
-    "date": "2026-12-19T10:28:19.777855",
+    "date": "2026-12-20T10:38:23.982445",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -613,12 +613,12 @@
   {
     "title": "NAFNet",
     "url": "https://doi.org/10.1007/978-3-031-20071-7_2",
-    "date": "2026-12-19T10:28:19.777852",
+    "date": "2026-12-20T10:38:23.982441",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -626,12 +626,12 @@
   {
     "title": "PyMAF-X",
     "url": "https://doi.org/10.1109/TPAMI.2023.3271691",
-    "date": "2026-12-19T10:28:19.777850",
+    "date": "2026-12-20T10:38:23.982438",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -639,12 +639,12 @@
   {
     "title": "HybrIK",
     "url": "https://doi.org/10.1109/CVPR46437.2021.00339",
-    "date": "2026-12-19T10:28:19.777848",
+    "date": "2026-12-20T10:38:23.982436",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -652,12 +652,12 @@
   {
     "title": "IDE-3D",
     "url": "https://doi.org/10.1145/3550454.3555506",
-    "date": "2026-12-19T10:28:19.777846",
+    "date": "2026-12-20T10:38:23.982434",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -665,12 +665,12 @@
   {
     "title": "StyleSDF",
     "url": "https://doi.org/10.1109/CVPR52688.2022.01314",
-    "date": "2026-12-19T10:28:19.777844",
+    "date": "2026-12-20T10:38:23.982431",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -678,12 +678,12 @@
   {
     "title": "EPro-PnP",
     "url": "https://doi.org/10.1109/TPAMI.2024.3354997",
-    "date": "2026-12-19T10:28:19.777843",
+    "date": "2026-12-20T10:38:23.982429",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -691,12 +691,12 @@
   {
     "title": "UniFormerV2",
     "url": "https://doi.org/10.1109/ICCV51070.2023.00157",
-    "date": "2026-12-19T10:28:19.777841",
+    "date": "2026-12-20T10:38:23.982426",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -704,12 +704,12 @@
   {
     "title": "Panini-Net",
     "url": "https://doi.org/10.1609/aaai.v36i3.20159",
-    "date": "2026-12-19T10:28:19.777839",
+    "date": "2026-12-20T10:38:23.982424",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -717,12 +717,12 @@
   {
     "title": "Thin-Plate Spline Motion Model",
     "url": "https://doi.org/10.1109/CVPR52688.2022.00364",
-    "date": "2026-12-19T10:28:19.777837",
+    "date": "2026-12-20T10:38:23.982422",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -730,12 +730,12 @@
   {
     "title": "E2FGVI",
     "url": "https://doi.org/10.1109/CVPR52688.2022.01704",
-    "date": "2026-12-19T10:28:19.777833",
+    "date": "2026-12-20T10:38:23.982417",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -743,12 +743,12 @@
   {
     "title": "PTI",
     "url": "https://doi.org/10.1145/3544777",
-    "date": "2026-12-19T10:28:19.777832",
+    "date": "2026-12-20T10:38:23.982415",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -756,12 +756,12 @@
   {
     "title": "PoolFormer",
     "url": "https://doi.org/10.1109/CVPR52688.2022.01055",
-    "date": "2026-12-19T10:28:19.777830",
+    "date": "2026-12-20T10:38:23.982413",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -769,12 +769,12 @@
   {
     "title": "ECON",
     "url": "https://doi.org/10.1109/CVPR52729.2023.00057",
-    "date": "2026-12-19T10:28:19.777828",
+    "date": "2026-12-20T10:38:23.982410",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -782,12 +782,12 @@
   {
     "title": "ICON",
     "url": "https://doi.org/10.1109/CVPR52688.2022.01294",
-    "date": "2026-12-19T10:28:19.777826",
+    "date": "2026-12-20T10:38:23.982408",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -795,12 +795,12 @@
   {
     "title": "LIDA",
     "url": "https://doi.org/10.18653/v1/2023.acl-demo.11",
-    "date": "2026-12-19T10:28:19.777824",
+    "date": "2026-12-20T10:38:23.982405",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -808,12 +808,12 @@
   {
     "title": "GLIP",
     "url": "https://doi.org/10.1109/CVPR52688.2022.01069",
-    "date": "2026-12-19T10:28:19.777823",
+    "date": "2026-12-20T10:38:23.982403",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -821,12 +821,12 @@
   {
     "title": "VQ-Diffusion",
     "url": "https://doi.org/10.1109/CVPR52688.2022.01043",
-    "date": "2026-12-19T10:28:19.777821",
+    "date": "2026-12-20T10:38:23.982401",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -834,12 +834,12 @@
   {
     "title": "Bringing Old Photo Back to Life",
     "url": "https://doi.org/10.1109/CVPR42600.2020.00282",
-    "date": "2026-12-19T10:28:19.777819",
+    "date": "2026-12-20T10:38:23.982398",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -847,12 +847,12 @@
   {
     "title": "MTTR",
     "url": "https://doi.org/10.1109/CVPR52688.2022.00493",
-    "date": "2026-12-19T10:28:19.777817",
+    "date": "2026-12-20T10:38:23.982396",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -860,12 +860,12 @@
   {
     "title": "Swin2SR",
     "url": "https://doi.org/10.1007/978-3-031-25063-7_42",
-    "date": "2026-12-19T10:28:19.777815",
+    "date": "2026-12-20T10:38:23.982393",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -873,12 +873,12 @@
   {
     "title": "VRT",
     "url": "https://doi.org/10.1109/TIP.2024.3372454",
-    "date": "2026-12-19T10:28:19.777813",
+    "date": "2026-12-20T10:38:23.982390",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -886,12 +886,12 @@
   {
     "title": "SwinIR",
     "url": "https://doi.org/10.1109/ICCVW54120.2021.00210",
-    "date": "2026-12-19T10:28:19.777811",
+    "date": "2026-12-20T10:38:23.982388",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -899,12 +899,12 @@
   {
     "title": "JoJoGAN",
     "url": "https://doi.org/10.1007/978-3-031-19787-1_8",
-    "date": "2026-12-19T10:28:19.777808",
+    "date": "2026-12-20T10:38:23.982384",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -912,12 +912,12 @@
   {
     "title": "RVM",
     "url": "https://doi.org/10.1109/WACV51458.2022.00319",
-    "date": "2026-12-19T10:28:19.777806",
+    "date": "2026-12-20T10:38:23.982381",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -925,12 +925,12 @@
   {
     "title": "LaMa",
     "url": "https://doi.org/10.1109/WACV51458.2022.00323",
-    "date": "2026-12-19T10:28:19.777804",
+    "date": "2026-12-20T10:38:23.982379",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -938,12 +938,12 @@
   {
     "title": "Instant-NGP",
     "url": "https://doi.org/10.1145/3528223.3530127",
-    "date": "2026-12-19T10:28:19.777802",
+    "date": "2026-12-20T10:38:23.982376",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -951,12 +951,12 @@
   {
     "title": "StyleCariGAN",
     "url": "https://doi.org/10.1145/3450626.3459860",
-    "date": "2026-12-19T10:28:19.777800",
+    "date": "2026-12-20T10:38:23.982374",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -964,12 +964,12 @@
   {
     "title": "Live Speech Portraits",
     "url": "https://doi.org/10.1145/3478513.3480484",
-    "date": "2026-12-19T10:28:19.777796",
+    "date": "2026-12-20T10:38:23.982369",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -977,12 +977,12 @@
   {
     "title": "GFPGAN",
     "url": "https://doi.org/10.1109/CVPR46437.2021.00905",
-    "date": "2026-12-19T10:28:19.777794",
+    "date": "2026-12-20T10:38:23.982366",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -990,12 +990,12 @@
   {
     "title": "Real-ESRGAN",
     "url": "https://doi.org/10.1109/ICCVW54120.2021.00217",
-    "date": "2026-12-19T10:28:19.777792",
+    "date": "2026-12-20T10:38:23.982364",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1003,12 +1003,12 @@
   {
     "title": "Lifespan Age Transformation Synthesis",
     "url": "https://doi.org/10.1007/978-3-030-58539-6_44",
-    "date": "2026-12-19T10:28:19.777790",
+    "date": "2026-12-20T10:38:23.982361",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1016,12 +1016,12 @@
   {
     "title": "InterFaceGAN",
     "url": "https://doi.org/10.1109/CVPR42600.2020.00926",
-    "date": "2026-12-19T10:28:19.777788",
+    "date": "2026-12-20T10:38:23.982359",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1029,12 +1029,12 @@
   {
     "title": "HiGAN",
     "url": "https://doi.org/10.1007/s11263-020-01429-5",
-    "date": "2026-12-19T10:28:19.777786",
+    "date": "2026-12-20T10:38:23.982356",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1042,12 +1042,12 @@
   {
     "title": "SeFa",
     "url": "https://doi.org/10.1109/CVPR46437.2021.00158",
-    "date": "2026-12-19T10:28:19.777784",
+    "date": "2026-12-20T10:38:23.982354",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1055,12 +1055,12 @@
   {
     "title": "Rewriting a Deep Generative Model",
     "url": "https://doi.org/10.1007/978-3-030-58452-8_21",
-    "date": "2026-12-19T10:28:19.777782",
+    "date": "2026-12-20T10:38:23.982351",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1068,12 +1068,12 @@
   {
     "title": "Anycost GAN",
     "url": "https://doi.org/10.1109/CVPR46437.2021.01474",
-    "date": "2026-12-19T10:28:19.777780",
+    "date": "2026-12-20T10:38:23.982349",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1081,12 +1081,12 @@
   {
     "title": "NeX",
     "url": "https://doi.org/10.1109/CVPR46437.2021.00843",
-    "date": "2026-12-19T10:28:19.777773",
+    "date": "2026-12-20T10:38:23.982344",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1094,12 +1094,12 @@
   {
     "title": "TediGAN",
     "url": "https://doi.org/10.1109/CVPR46437.2021.00229",
-    "date": "2026-12-19T10:28:19.777771",
+    "date": "2026-12-20T10:38:23.982342",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1107,12 +1107,12 @@
   {
     "title": "SimSwap",
     "url": "https://doi.org/10.1145/3394171.3413630",
-    "date": "2026-12-19T10:28:19.777769",
+    "date": "2026-12-20T10:38:23.982339",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1120,12 +1120,12 @@
   {
     "title": "Parallel WaveGAN",
     "url": "https://doi.org/10.1109/ICASSP40776.2020.9053795",
-    "date": "2026-12-19T10:28:19.777767",
+    "date": "2026-12-20T10:38:23.982337",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1133,12 +1133,12 @@
   {
     "title": "StyleCLIP",
     "url": "https://doi.org/10.1109/ICCV48922.2021.00209",
-    "date": "2026-12-19T10:28:19.777765",
+    "date": "2026-12-20T10:38:23.982334",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1146,12 +1146,12 @@
   {
     "title": "StyleGAN-NADA",
     "url": "https://doi.org/10.1145/3528223.3530164",
-    "date": "2026-12-19T10:28:19.777763",
+    "date": "2026-12-20T10:38:23.982332",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1159,12 +1159,12 @@
   {
     "title": "NeRViS",
     "url": "https://doi.org/10.1109/ICCV48922.2021.00230",
-    "date": "2026-12-19T10:28:19.777761",
+    "date": "2026-12-20T10:38:23.982329",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1172,12 +1172,12 @@
   {
     "title": "AnimeGANv3",
     "url": "http://doi.org/10.1587/transinf.2023EDP7061",
-    "date": "2026-12-19T10:28:19.777759",
+    "date": "2026-12-20T10:38:23.982327",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1185,12 +1185,12 @@
   {
     "title": "AnimeGANv2",
     "url": "https://doi.org/10.1007/978-981-15-5577-0_18",
-    "date": "2026-12-19T10:28:19.777757",
+    "date": "2026-12-20T10:38:23.982324",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1198,12 +1198,12 @@
   {
     "title": "HyperStyle",
     "url": "https://doi.org/10.1109/CVPR52688.2022.01796",
-    "date": "2026-12-19T10:28:19.777755",
+    "date": "2026-12-20T10:38:23.982322",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1211,12 +1211,12 @@
   {
     "title": "SAM",
     "url": "https://doi.org/10.1145/3450626.3459805",
-    "date": "2026-12-19T10:28:19.777753",
+    "date": "2026-12-20T10:38:23.982319",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1224,12 +1224,12 @@
   {
     "title": "encoder4editing",
     "url": "https://doi.org/10.1145/3450626.3459838",
-    "date": "2026-12-19T10:28:19.777751",
+    "date": "2026-12-20T10:38:23.982317",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1237,12 +1237,12 @@
   {
     "title": "ReStyle",
     "url": "https://doi.org/10.1109/ICCV48922.2021.00664",
-    "date": "2026-12-19T10:28:19.777749",
+    "date": "2026-12-20T10:38:23.982314",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1250,12 +1250,12 @@
   {
     "title": "Pixel2Style2Pixel",
     "url": "https://doi.org/10.1109/CVPR46437.2021.00232",
-    "date": "2026-12-19T10:28:19.777746",
+    "date": "2026-12-20T10:38:23.982309",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1263,12 +1263,12 @@
   {
     "title": "SVG VAE",
     "url": "https://doi.org/10.1109/ICCV.2019.00802",
-    "date": "2026-12-19T10:28:19.777744",
+    "date": "2026-12-20T10:38:23.982306",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1276,12 +1276,12 @@
   {
     "title": "Stylized Neural Painting",
     "url": "https://doi.org/10.1109/CVPR46437.2021.01543",
-    "date": "2026-12-19T10:28:19.777740",
+    "date": "2026-12-20T10:38:23.982297",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1289,12 +1289,12 @@
   {
     "title": "SkyAR",
     "url": "https://doi.org/10.1109/TIP.2022.3192717",
-    "date": "2026-12-19T10:28:19.777738",
+    "date": "2026-12-20T10:38:23.982291",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1302,12 +1302,12 @@
   {
     "title": "MSG-Net",
     "url": "https://doi.org/10.1007/978-3-030-11018-5_32",
-    "date": "2026-12-19T10:28:19.777736",
+    "date": "2026-12-20T10:38:23.982286",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1315,12 +1315,12 @@
   {
     "title": "Wav2Lip",
     "url": "https://doi.org/10.1145/3394171.3413532",
-    "date": "2026-12-19T10:28:19.777734",
+    "date": "2026-12-20T10:38:23.982280",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1328,12 +1328,12 @@
   {
     "title": "HiDT",
     "url": "https://doi.org/10.1109/CVPR42600.2020.00751",
-    "date": "2026-12-19T10:28:19.777732",
+    "date": "2026-12-20T10:38:23.982275",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1341,12 +1341,12 @@
   {
     "title": "AvatarCLIP",
     "url": "https://doi.org/10.1145/3528223.3530094",
-    "date": "2026-12-19T10:28:19.777731",
+    "date": "2026-12-20T10:38:23.982269",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1354,12 +1354,12 @@
   {
     "title": "LaSAFT",
     "url": "https://doi.org/10.1109/ICASSP39728.2021.9413896",
-    "date": "2026-12-19T10:28:19.777729",
+    "date": "2026-12-20T10:38:23.982245",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1367,12 +1367,12 @@
   {
     "title": "Open-Unmix",
     "url": "https://doi.org/10.21105/joss.01667",
-    "date": "2026-12-19T10:28:19.777727",
+    "date": "2026-12-20T10:38:23.982240",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1380,12 +1380,12 @@
   {
     "title": "Neural Style Transfer",
     "url": "https://doi.org/10.1167/16.12.326",
-    "date": "2026-12-19T10:28:19.777723",
+    "date": "2026-12-20T10:38:23.982230",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1393,12 +1393,12 @@
   {
     "title": "Ithaca",
     "url": "https://doi.org/10.1038/s41586-022-04448-z",
-    "date": "2026-12-19T10:28:19.777722",
+    "date": "2026-12-20T10:38:23.982224",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1406,12 +1406,12 @@
   {
     "title": "GraphCast",
     "url": "https://doi.org/10.1126/science.adi2336",
-    "date": "2026-12-19T10:28:19.777720",
+    "date": "2026-12-20T10:38:23.982204",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1419,12 +1419,12 @@
   {
     "title": "AlphaTensor",
     "url": "https://doi.org/10.1038/s41586-022-05172-4",
-    "date": "2026-12-19T10:28:19.777716",
+    "date": "2026-12-20T10:38:23.982200",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1432,12 +1432,12 @@
   {
     "title": "AlphaFold",
     "url": "https://doi.org/10.1038/s41586-021-03819-2",
-    "date": "2026-12-19T10:28:19.777714",
+    "date": "2026-12-20T10:38:23.982197",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1445,12 +1445,12 @@
   {
     "title": "Skillful Precipitation Nowcasting Using Deep Generative Models of Radar",
     "url": "https://doi.org/10.1038/s41586-021-03854-z",
-    "date": "2026-12-19T10:28:19.777712",
+    "date": "2026-12-20T10:38:23.982195",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1458,12 +1458,12 @@
   {
     "title": "LDM",
     "url": "https://doi.org/10.1109/CVPR52688.2022.01042",
-    "date": "2026-12-19T10:28:19.777710",
+    "date": "2026-12-20T10:38:23.982192",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1471,12 +1471,12 @@
   {
     "title": "Rethinking Style Transfer: From Pixels to Parameterized Brushstrokes",
     "url": "https://doi.org/10.1109/CVPR46437.2021.01202",
-    "date": "2026-12-19T10:28:19.777708",
+    "date": "2026-12-20T10:38:23.982190",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1484,12 +1484,12 @@
   {
     "title": "Geometry-Free View Synthesis",
     "url": "https://doi.org/10.1109/ICCV48922.2021.01409",
-    "date": "2026-12-19T10:28:19.777706",
+    "date": "2026-12-20T10:38:23.982187",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1497,12 +1497,12 @@
   {
     "title": "Taming Transformers for High-Resolution Image Synthesis",
     "url": "https://doi.org/10.1109/CVPR46437.2021.01268",
-    "date": "2026-12-19T10:28:19.777704",
+    "date": "2026-12-20T10:38:23.982184",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1510,12 +1510,12 @@
   {
     "title": "MakeItTalk",
     "url": "https://doi.org/10.1145/3414685.3417774",
-    "date": "2026-12-19T10:28:19.777702",
+    "date": "2026-12-20T10:38:23.982182",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1523,12 +1523,12 @@
   {
     "title": "Instance-aware Image Colorization",
     "url": "https://doi.org/10.1109/CVPR42600.2020.00799",
-    "date": "2026-12-19T10:28:19.777701",
+    "date": "2026-12-20T10:38:23.982179",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1536,12 +1536,12 @@
   {
     "title": "FGVC",
     "url": "https://doi.org/10.1007/978-3-030-58610-2_42",
-    "date": "2026-12-19T10:28:19.777699",
+    "date": "2026-12-20T10:38:23.982176",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1549,12 +1549,12 @@
   {
     "title": "3D Photo Inpainting",
     "url": "https://doi.org/10.1109/CVPR42600.2020.00805",
-    "date": "2026-12-19T10:28:19.777697",
+    "date": "2026-12-20T10:38:23.982174",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1562,12 +1562,12 @@
   {
     "title": "ByteTrack",
     "url": "https://doi.org/10.1007/978-3-031-20047-2_1",
-    "date": "2026-12-19T10:28:19.777695",
+    "date": "2026-12-20T10:38:23.982171",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1575,12 +1575,12 @@
   {
     "title": "DualStyleGAN",
     "url": "https://doi.org/10.1109/CVPR52688.2022.00754",
-    "date": "2026-12-19T10:28:19.777693",
+    "date": "2026-12-20T10:38:23.982169",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1588,12 +1588,12 @@
   {
     "title": "VToonify",
     "url": "https://doi.org/10.1145/3550454.3555437",
-    "date": "2026-12-19T10:28:19.777690",
+    "date": "2026-12-20T10:38:23.982165",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1601,12 +1601,12 @@
   {
     "title": "CartoonGAN",
     "url": "https://doi.org/10.1109/CVPR.2018.00986",
-    "date": "2026-12-19T10:28:19.777688",
+    "date": "2026-12-20T10:38:23.982162",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1614,12 +1614,12 @@
   {
     "title": "MoCo",
     "url": "https://doi.org/10.1109/CVPR42600.2020.00975",
-    "date": "2026-12-19T10:28:19.777686",
+    "date": "2026-12-20T10:38:23.982160",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1627,12 +1627,12 @@
   {
     "title": "ESM",
     "url": "https://doi.org/10.1101/622803",
-    "date": "2026-12-19T10:28:19.777684",
+    "date": "2026-12-20T10:38:23.982157",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1640,12 +1640,12 @@
   {
     "title": "Omnivore",
     "url": "https://doi.org/10.1109/CVPR52688.2022.01563",
-    "date": "2026-12-19T10:28:19.777682",
+    "date": "2026-12-20T10:38:23.982154",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1653,12 +1653,12 @@
   {
     "title": "ConvNeXt",
     "url": "https://doi.org/10.1109/CVPR52688.2022.01167",
-    "date": "2026-12-19T10:28:19.777680",
+    "date": "2026-12-20T10:38:23.982152",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1666,12 +1666,12 @@
   {
     "title": "Mask2Former",
     "url": "https://doi.org/10.1109/CVPR52688.2022.00135",
-    "date": "2026-12-19T10:28:19.777678",
+    "date": "2026-12-20T10:38:23.982149",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1679,12 +1679,12 @@
   {
     "title": "Detic",
     "url": "https://doi.org/10.1007/978-3-031-20077-9_21",
-    "date": "2026-12-19T10:28:19.777676",
+    "date": "2026-12-20T10:38:23.982147",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1692,12 +1692,12 @@
   {
     "title": "PIFuHD",
     "url": "https://doi.org/10.1109/CVPR42600.2020.00016",
-    "date": "2026-12-19T10:28:19.777674",
+    "date": "2026-12-20T10:38:23.982144",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1705,12 +1705,12 @@
   {
     "title": "PIFu",
     "url": "https://doi.org/10.1109/ICCV.2019.00239",
-    "date": "2026-12-19T10:28:19.777673",
+    "date": "2026-12-20T10:38:23.982142",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1718,12 +1718,12 @@
   {
     "title": "Nerfies",
     "url": "https://doi.org/10.1109/ICCV48922.2021.00581",
-    "date": "2026-12-19T10:28:19.777671",
+    "date": "2026-12-20T10:38:23.982139",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1731,12 +1731,12 @@
   {
     "title": "StylEx",
     "url": "https://doi.org/10.1109/ICCV48922.2021.00073",
-    "date": "2026-12-19T10:28:19.777669",
+    "date": "2026-12-20T10:38:23.982137",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1744,12 +1744,12 @@
   {
     "title": "BiT",
     "url": "https://doi.org/10.1007/978-3-030-58558-7_29",
-    "date": "2026-12-19T10:28:19.777667",
+    "date": "2026-12-20T10:38:23.982134",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1757,12 +1757,12 @@
   {
     "title": "OWL-ViT",
     "url": "https://doi.org/10.1007/978-3-031-20080-9_42",
-    "date": "2026-12-19T10:28:19.777665",
+    "date": "2026-12-20T10:38:23.982132",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1770,12 +1770,12 @@
   {
     "title": "FILM",
     "url": "https://doi.org/10.1007/978-3-031-20071-7_15",
-    "date": "2026-12-19T10:28:19.777662",
+    "date": "2026-12-20T10:38:23.982128",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1783,12 +1783,12 @@
   {
     "title": "Dream Fields",
     "url": "https://doi.org/10.1109/CVPR52688.2022.00094",
-    "date": "2026-12-19T10:28:19.777660",
+    "date": "2026-12-20T10:38:23.982125",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1796,12 +1796,12 @@
   {
     "title": "Motion Representations for Articulated Animation",
     "url": "https://doi.org/10.1109/CVPR46437.2021.01344",
-    "date": "2026-12-19T10:28:19.777656",
+    "date": "2026-12-20T10:38:23.982121",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1809,12 +1809,12 @@
   {
     "title": "Motion Supervised co-part Segmentation",
     "url": "https://doi.org/10.1109/ICPR48806.2021.9412520",
-    "date": "2026-12-19T10:28:19.777654",
+    "date": "2026-12-20T10:38:23.982118",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1822,12 +1822,12 @@
   {
     "title": "Text2Human",
     "url": "https://doi.org/10.1145/3528223.3530104",
-    "date": "2026-12-19T10:28:19.777650",
+    "date": "2026-12-20T10:38:23.982113",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1835,12 +1835,12 @@
   {
     "title": "StyleGAN-Human",
     "url": "https://doi.org/10.1007/978-3-031-19787-1_1",
-    "date": "2026-12-19T10:28:19.777646",
+    "date": "2026-12-20T10:38:23.982109",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1848,12 +1848,12 @@
   {
     "title": "StyleGAN 2",
     "url": "https://doi.org/10.1109/CVPR42600.2020.00813",
-    "date": "2026-12-19T10:28:19.777644",
+    "date": "2026-12-20T10:38:23.982106",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1861,12 +1861,12 @@
   {
     "title": "Learning to Paint",
     "url": "https://doi.org/10.1109/ICCV.2019.00880",
-    "date": "2026-12-19T10:28:19.777642",
+    "date": "2026-12-20T10:38:23.982103",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""
@@ -1874,12 +1874,12 @@
   {
     "title": "3D Ken Burns",
     "url": "https://doi.org/10.1145/3355089.3356528",
-    "date": "2026-12-19T10:28:19.777639",
+    "date": "2026-12-20T10:38:23.982099",
     "author": "AI Agent",
     "tags": [
       "Paper",
-      "Citation",
-      "Research"
+      "Research",
+      "Citation"
     ],
     "category": "research",
     "excerpt": ""

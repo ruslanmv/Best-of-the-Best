@@ -2094,9 +2094,16 @@
   },
   {
     "kind": "tutorial",
-    "id": "huggingartists",
+    "id": "introduction-to-the-tensorflow-models-nlp-library",
     "version": 1,
-    "date": "2026-12-19",
-    "filename": "2026-12-19-tutorial-huggingartists.md"
+    "date": "2026-12-20",
+    "filename": "2026-12-20-tutorial-introduction-to-the-tensorflow-models-nlp-library.md"
+  },
+  {
+    "kind": "tutorial",
+    "id": "introduction-to-the-tensorflow-models-nlp-library",
+    "version": 1,
+    "date": "2026-12-20",
+    "filename": "2026-12-20-tutorial-introduction-to-the-tensorflow-models-nlp-library.md"
   }
 ]
