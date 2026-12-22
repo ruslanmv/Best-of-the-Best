@@ -2101,9 +2101,16 @@
   },
   {
     "kind": "tutorial",
-    "id": "introduction-to-the-tensorflow-models-nlp-library",
+    "id": "cirq",
     "version": 1,
-    "date": "2026-12-20",
-    "filename": "2026-12-20-tutorial-introduction-to-the-tensorflow-models-nlp-library.md"
+    "date": "2026-12-22",
+    "filename": "2026-12-22-tutorial-cirq.md"
+  },
+  {
+    "kind": "tutorial",
+    "id": "cirq",
+    "version": 1,
+    "date": "2026-12-22",
+    "filename": "2026-12-22-tutorial-cirq.md"
   }
 ]

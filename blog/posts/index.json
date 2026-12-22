@@ -275,6 +275,21 @@
     "teaser": "/assets/images/2026-07-26-tutorial-mars5/teaser-ai.jpg"
   },
   {
+    "filename": "2026-12-22-tutorial-cirq.md",
+    "url": "/blog/posts/2026-12-22-tutorial-cirq.html",
+    "title": "cirq: python library for quantum circuits and simulations",
+    "date": "2026-12-22T09:00:00+00:00",
+    "author": "Ruslanmv",
+    "tags": [
+      "cirq",
+      "quantum-computing",
+      "python",
+      "quantum-circuits"
+    ],
+    "excerpt": "Learn about cirq, a Python library for quantum computing. Explore its features, installation, and practical examples. Perfect for researchers and developers in quantum tech.",
+    "teaser": "/assets/images/2026-12-22-tutorial-cirq/teaser-ai.jpg"
+  },
+  {
     "filename": "2026-10-21-tutorial-chatrwkv.md",
     "url": "/blog/posts/2026-10-21-tutorial-chatrwkv.html",
     "title": "chatrwkv: state-of-the-art conversational ai model for text generation",
