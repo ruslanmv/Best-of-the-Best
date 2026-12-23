@@ -2108,9 +2108,16 @@
   },
   {
     "kind": "tutorial",
-    "id": "cirq",
+    "id": "clip-as-service",
     "version": 1,
-    "date": "2026-12-22",
-    "filename": "2026-12-22-tutorial-cirq.md"
+    "date": "2026-12-23",
+    "filename": "2026-12-23-tutorial-clip-as-service.md"
+  },
+  {
+    "kind": "tutorial",
+    "id": "clip-as-service",
+    "version": 1,
+    "date": "2026-12-23",
+    "filename": "2026-12-23-tutorial-clip-as-service.md"
   }
 ]

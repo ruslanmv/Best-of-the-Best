@@ -2713,6 +2713,21 @@
     "teaser": "/assets/images/2026-05-07-paper-bytetrack/teaser-ai.jpg"
   },
   {
+    "filename": "2026-12-23-tutorial-clip-as-service.md",
+    "url": "/blog/posts/2026-12-23-tutorial-clip-as-service.html",
+    "title": "clip-as-service: Simplify AI Integration for Image and Text Tasks",
+    "date": "2026-12-23T09:00:00+00:00",
+    "author": "Ruslanmv",
+    "tags": [
+      "clip-as-service",
+      "image-captioning",
+      "text-classification",
+      "machine-learning"
+    ],
+    "excerpt": "Learn how to use CLIP-as-service, a cloud-based platform that simplifies the integration of advanced NLP and vision capabilities into applications, enhancing functionality and user experience.",
+    "teaser": "/assets/images/2026-12-23-tutorial-clip-as-service/teaser-ai.jpg"
+  },
+  {
     "filename": "2026-05-22-tutorial-dm-control.md",
     "url": "/blog/posts/2026-05-22-tutorial-dm-control.html",
     "title": "dm_control: Python Library for Reinforcement Learning Simulations",
