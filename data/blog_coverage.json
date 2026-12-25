@@ -2122,9 +2122,16 @@
   },
   {
     "kind": "tutorial",
-    "id": "tpot",
+    "id": "jina",
     "version": 1,
-    "date": "2026-12-24",
-    "filename": "2026-12-24-tutorial-tpot.md"
+    "date": "2026-12-25",
+    "filename": "2026-12-25-tutorial-jina.md"
+  },
+  {
+    "kind": "tutorial",
+    "id": "jina",
+    "version": 1,
+    "date": "2026-12-25",
+    "filename": "2026-12-25-tutorial-jina.md"
   }
 ]
