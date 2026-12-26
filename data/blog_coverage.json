@@ -2129,9 +2129,16 @@
   },
   {
     "kind": "tutorial",
-    "id": "jina",
+    "id": "mmrotate",
     "version": 1,
-    "date": "2026-12-25",
-    "filename": "2026-12-25-tutorial-jina.md"
+    "date": "2026-12-26",
+    "filename": "2026-12-26-tutorial-mmrotate.md"
+  },
+  {
+    "kind": "tutorial",
+    "id": "mmrotate",
+    "version": 1,
+    "date": "2026-12-26",
+    "filename": "2026-12-26-tutorial-mmrotate.md"
   }
 ]
