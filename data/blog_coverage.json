@@ -2136,9 +2136,16 @@
   },
   {
     "kind": "tutorial",
-    "id": "mmrotate",
+    "id": "aesthetics-predictor",
     "version": 1,
-    "date": "2026-12-26",
-    "filename": "2026-12-26-tutorial-mmrotate.md"
+    "date": "2026-12-27",
+    "filename": "2026-12-27-tutorial-aesthetics-predictor.md"
+  },
+  {
+    "kind": "tutorial",
+    "id": "aesthetics-predictor",
+    "version": 1,
+    "date": "2026-12-27",
+    "filename": "2026-12-27-tutorial-aesthetics-predictor.md"
   }
 ]

@@ -1044,6 +1044,21 @@
     "teaser": "/assets/images/2026-04-13-repo-ultralytics-ultralytics/teaser-ai.jpg"
   },
   {
+    "filename": "2026-12-27-tutorial-aesthetics-predictor.md",
+    "url": "/blog/posts/2026-12-27-tutorial-aesthetics-predictor.html",
+    "title": "aesthetics-predictor: machine-learning-tool-for-evaluating-visual-content",
+    "date": "2026-12-27T09:00:00+00:00",
+    "author": "Ruslanmv",
+    "tags": [
+      "aesthetics-predictor",
+      "machine-learning",
+      "image-evaluation",
+      "video-analysis"
+    ],
+    "excerpt": "Learn about aesthetics-predictor, a powerful machine learning tool for evaluating the aesthetic quality of images and videos. Discover its key features, use cases, and practical examples in this comprehensive guide.",
+    "teaser": "/assets/images/2026-12-27-tutorial-aesthetics-predictor/teaser-ai.jpg"
+  },
+  {
     "filename": "2026-04-15-repo-google-research-google-research.md",
     "url": "/blog/posts/2026-04-15-repo-google-research-google-research.html",
     "title": "google-research/google research for machine learning projects",
