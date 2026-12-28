@@ -2143,9 +2143,16 @@
   },
   {
     "kind": "tutorial",
-    "id": "aesthetics-predictor",
+    "id": "flashlight",
     "version": 1,
-    "date": "2026-12-27",
-    "filename": "2026-12-27-tutorial-aesthetics-predictor.md"
+    "date": "2026-12-28",
+    "filename": "2026-12-28-tutorial-flashlight.md"
+  },
+  {
+    "kind": "tutorial",
+    "id": "flashlight",
+    "version": 1,
+    "date": "2026-12-28",
+    "filename": "2026-12-28-tutorial-flashlight.md"
   }
 ]

@@ -2023,6 +2023,21 @@
     "teaser": "/assets/images/2026-06-25-tutorial-crawl4ai/teaser-ai.jpg"
   },
   {
+    "filename": "2026-12-28-tutorial-flashlight.md",
+    "url": "/blog/posts/2026-12-28-tutorial-flashlight.html",
+    "title": "flashlight: pytorch-based-machine-learning-guide",
+    "date": "2026-12-28T09:00:00+00:00",
+    "author": "Ruslanmv",
+    "tags": [
+      "flashlight",
+      "pytorch",
+      "machine-learning",
+      "deep-learning"
+    ],
+    "excerpt": "Learn about Flashlight, a user-friendly PyTorch framework for building and deploying deep learning models. Discover installation, key features, and practical examples.",
+    "teaser": "/assets/images/2026-12-28-tutorial-flashlight/teaser-ai.jpg"
+  },
+  {
     "filename": "2026-05-29-tutorial-opik.md",
     "url": "/blog/posts/2026-05-29-tutorial-opik.html",
     "title": "opik-software-for-spacecraft-trajectory-modeling",
