@@ -2150,9 +2150,16 @@
   },
   {
     "kind": "tutorial",
-    "id": "flashlight",
+    "id": "rl-unplugged",
     "version": 1,
-    "date": "2026-12-28",
-    "filename": "2026-12-28-tutorial-flashlight.md"
+    "date": "2026-12-29",
+    "filename": "2026-12-29-tutorial-rl-unplugged.md"
+  },
+  {
+    "kind": "tutorial",
+    "id": "rl-unplugged",
+    "version": 1,
+    "date": "2026-12-29",
+    "filename": "2026-12-29-tutorial-rl-unplugged.md"
   }
 ]

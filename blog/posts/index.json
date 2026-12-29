@@ -2038,6 +2038,21 @@
     "teaser": "/assets/images/2026-12-28-tutorial-flashlight/teaser-ai.jpg"
   },
   {
+    "filename": "2026-12-29-tutorial-rl-unplugged.md",
+    "url": "/blog/posts/2026-12-29-tutorial-rl-unplugged.html",
+    "title": "rl-unplugged-python-library-for-reinforcement-learning",
+    "date": "2026-12-29T09:00:00+00:00",
+    "author": "Ruslanmv",
+    "tags": [
+      "rl-unplugged",
+      "reinforcement-learning",
+      "python",
+      "machine-learning"
+    ],
+    "excerpt": "Explore RL Unplugged, a Python library for reinforcement learning. Learn how to set up, use pre-built algorithms, and create custom environments. Perfect for beginners and experts alike.",
+    "teaser": "/assets/images/2026-12-29-tutorial-rl-unplugged/teaser-ai.jpg"
+  },
+  {
     "filename": "2026-05-29-tutorial-opik.md",
     "url": "/blog/posts/2026-05-29-tutorial-opik.html",
     "title": "opik-software-for-spacecraft-trajectory-modeling",
