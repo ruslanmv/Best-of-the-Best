@@ -2157,9 +2157,16 @@
   },
   {
     "kind": "tutorial",
-    "id": "rl-unplugged",
+    "id": "scenic",
     "version": 1,
-    "date": "2026-12-29",
-    "filename": "2026-12-29-tutorial-rl-unplugged.md"
+    "date": "2026-12-30",
+    "filename": "2026-12-30-tutorial-scenic.md"
+  },
+  {
+    "kind": "tutorial",
+    "id": "scenic",
+    "version": 1,
+    "date": "2026-12-30",
+    "filename": "2026-12-30-tutorial-scenic.md"
   }
 ]

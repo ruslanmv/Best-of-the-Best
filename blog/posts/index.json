@@ -455,6 +455,24 @@
     "teaser": "/assets/images/2026-11-25-tutorial-tpu/teaser-ai.jpg"
   },
   {
+    "filename": "2026-12-30-tutorial-scenic.md",
+    "url": "/blog/posts/2026-12-30-tutorial-scenic.html",
+    "title": "scenic-compiler-for-visual-scenarios",
+    "date": "2026-12-30T09:00:00+00:00",
+    "author": "Ruslanmv",
+    "tags": [
+      "scenic",
+      "visual-scenarios",
+      "scenario-generator",
+      "compiler",
+      "user-interfaces",
+      "optimization",
+      "python"
+    ],
+    "excerpt": "Explore the key features of Scenic 3, a powerful tool for creating and optimizing visual scenarios. Learn how to get started with step-by-step guides and practical examples.",
+    "teaser": "/assets/images/2026-12-30-tutorial-scenic/teaser-ai.jpg"
+  },
+  {
     "filename": "2026-04-29-paper-swinir.md",
     "url": "/blog/posts/2026-04-29-paper-swinir.html",
     "title": "SwinIR: Advanced Image Restoration Framework | SEO Optimized",
