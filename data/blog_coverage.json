@@ -2171,9 +2171,16 @@
   },
   {
     "kind": "tutorial",
-    "id": "text-generation-with-rnn",
+    "id": "clipdraw",
     "version": 1,
-    "date": "2026-12-31",
-    "filename": "2026-12-31-tutorial-text-generation-with-rnn.md"
+    "date": "2027-01-01",
+    "filename": "2027-01-01-tutorial-clipdraw.md"
+  },
+  {
+    "kind": "tutorial",
+    "id": "clipdraw",
+    "version": 1,
+    "date": "2027-01-01",
+    "filename": "2027-01-01-tutorial-clipdraw.md"
   }
 ]
