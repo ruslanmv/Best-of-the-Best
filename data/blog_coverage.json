@@ -2178,9 +2178,16 @@
   },
   {
     "kind": "tutorial",
-    "id": "clipdraw",
+    "id": "deeplab2",
     "version": 1,
-    "date": "2027-01-01",
-    "filename": "2027-01-01-tutorial-clipdraw.md"
+    "date": "2027-01-02",
+    "filename": "2027-01-02-tutorial-deeplab2.md"
+  },
+  {
+    "kind": "tutorial",
+    "id": "deeplab2",
+    "version": 1,
+    "date": "2027-01-02",
+    "filename": "2027-01-02-tutorial-deeplab2.md"
   }
 ]
